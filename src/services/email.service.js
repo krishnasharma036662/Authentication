@@ -8,7 +8,7 @@ const transporter = nodemailer.createTransport({
         type: 'OAuth2',
         user: config.GOOGLE_USER,
         clientId: config.GOOGLE_CLIENT_ID,
-        clientSecret: config.GOOGLESECRET,
+        clientSecret: config.GOOGLE_SECRET,
         refreshToken: config.GOOGLE_REFRESH_TOKEN
     }
 })
@@ -19,7 +19,7 @@ transporter.verify((error, success) => {
     if (error) {
         console.error('Error connecting to email server:', error);
     } else {
-        console.log('Email server is ready to send messages');
+        console.log('Email server is ready to send messages',success);
     }
 });
 

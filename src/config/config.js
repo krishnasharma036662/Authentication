@@ -28,6 +28,11 @@ if(!process.env.GOOGLE_USER) {
 const config = {
   mongoURI: process.env.MONGO_URI,
   jwtSecret: process.env.JWT_SECRET,
+  GOOGLE_SECRET:process.env.GOOGLE_SECRET,
+  GOOGLE_CLIENT_ID:process.env.GOOGLE_CLIENT_ID,
+  GOOGLE_REFRESH_TOKEN:process.env.GOOGLE_REFRESH_TOKEN,
+  GOOGLE_USER:process.env.GOOGLE_USER
+
 };
 
 export default config;
